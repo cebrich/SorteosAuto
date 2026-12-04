@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-12-03",
-    "numero": 97,
-    "nombre": "Sorteo del Jueves",
-    "archivo": "data/2026-12-03.csv",
-    "disponible": true
-  },
-  {
     "fecha": "2026-12-06",
     "numero": 98,
     "nombre": "Sorteo Extraordinario Día de la Constitución",
@@ -32,7 +25,7 @@
     "numero": 101,
     "nombre": "Sorteo del Jueves",
     "archivo": "data/2026-12-17.csv",
-    "disponible": false
+    "disponible": true
   },
   {
     "fecha": "2026-12-22",
@@ -68,5 +61,12 @@
     "nombre": "Sorteo Extraordinario de “El Niño”",
     "archivo": "data/2027-01-06.csv",
     "disponible": true
+  },
+  {
+    "fecha": "2027-01-07",
+    "numero": 2,
+    "nombre": "Sorteo del Jueves",
+    "archivo": "data/2027-01-07.csv",
+    "disponible": false
   }
 ]
