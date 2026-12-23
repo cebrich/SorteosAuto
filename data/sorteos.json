@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-12-22",
-    "numero": 102,
-    "nombre": "Sorteo Extraordinario de Navidad",
-    "archivo": "data/2026-12-22.csv",
-    "disponible": true
-  },
-  {
     "fecha": "2026-12-24",
     "numero": 103,
     "nombre": "Sorteo del Jueves",
@@ -67,6 +60,13 @@
     "numero": 6,
     "nombre": "Sorteo del Jueves",
     "archivo": "data/2027-01-21.csv",
+    "disponible": false
+  },
+  {
+    "fecha": "2027-01-23",
+    "numero": 7,
+    "nombre": "Sorteo del Sábado",
+    "archivo": "data/2027-01-23.csv",
     "disponible": false
   }
 ]
