@@ -18,7 +18,7 @@
     "numero": 3,
     "nombre": "Sorteo del Sábado",
     "archivo": "data/2027-01-09.csv",
-    "disponible": false
+    "disponible": true
   },
   {
     "fecha": "2027-01-14",
